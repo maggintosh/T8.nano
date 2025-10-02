@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "T8! - Nano Version",
+  "version": "1.0",
+  "description": "Übersetzt markierte Wörter mithilfe von Google Translate ins Deutsche",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "https://translate.googleapis.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "css": ["styles.css"]
+    }
+  ],
+  "action": {
+    "default_title": "Google Translate aktiv"
+  }
+}
